@@ -1,0 +1,12 @@
+/build/
+/dist/
+/.vs/
+**/obj/
+**/bin/
+*.user
+*.log
+.env*
+*.pfx
+*.key
+*.pem
+*.local.*
